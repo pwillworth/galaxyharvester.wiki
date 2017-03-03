@@ -22,7 +22,7 @@
 * tSchematicQualities - Quality groups for each schematic
 * tSchematicResWeights - Resource stat weights for each quality
 * tSchematicImages - List of locations of user sourced pictures of schematic items
-* tSchematicEvents - History of server best resource spawns related to schematics
+* tSchematicEvents - History of server best resource spawn events related to schematics and custom schematic add/edit events.
 * tObjectType - List of object types by crafting tab related to schematic items
 
 ### User Data
