@@ -26,5 +26,5 @@ Add, Edit, or Verify a resource spawn
 
 ### Response (xml)
 * result
-** **spawnName:** Name of resource spawn
-** **resultText:** outcome of post, can be list of actions performed or some error
+    * **spawnName:** Name of resource spawn
+    * **resultText:** outcome of post, can be list of actions performed or some error
