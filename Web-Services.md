@@ -5,3 +5,5 @@ The following web services can be used to integrate with the Galaxy Harvester we
 [[getResourceByName]]
 
 [[postResource]]
+
+[[markUnavailable]]
